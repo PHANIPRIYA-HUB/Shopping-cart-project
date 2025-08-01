@@ -1,0 +1,125 @@
+[
+    {
+        "id":1,
+        "image":"/Images/product-1-2.webp",
+        "secondimage":"/Images/product-1-1.webp",
+        "Productname":"Women V-Neck T-Shirt",
+        "price":"$28.00",
+        "tag":"New"
+    },
+    {
+        "id":2,
+        "image":"/Images/product-2-1.webp",
+        "secondimage":"/Images/product-2-2.webp",
+        "Productname":"Women Button-Down A-Line dress",
+        "price":"$500.00",
+        "oldprice":"$650.00",
+        "tag":"Sale"
+    },
+    {
+        "id":3,
+        "image":"/Images/product-3-1.webp",
+        "secondimage":"/Images/product-3-2.webp",
+        "Productname":"Women Wide-Leg Pants",
+        "price":"$799.00",
+        "tag":"New"
+    },
+    {
+        "id":4,
+        "image":"/Images/product-4-1.webp",
+        "secondimage":"/Images/product-4-2.webp",
+        "Productname":"Women Short-Sleeve Crew-Neck T-Shirt",
+        "price":"$499.00",
+        "tag":"New"
+    },
+    {
+        "id":5,
+        "image":"/Images/product-5-1.webp",
+        "secondimage":"/Images/product-5-2.webp",
+        "Productname":"Women Half Rim Square Sunglasses - A3074-Light Brown",
+        "price":"$ 700.00",
+        "tag":"New"
+    },
+    {
+        "id":6,
+        "image":"/Images/product-6-1.webp",
+        "secondimage":"/Images/product-6-2.webp",
+        "Productname":"Women Embellished Saree with Scallop-Border",
+        "price":"$ 3000.00",
+        "tag":"New"
+    },
+    {
+        "id":7,
+        "image":"/Images/product-7-1.webp",
+        "secondimage":"/Images/product-7-2.webp",
+        "Productname":"Women Stone-Studded Necklace & Earings Set",
+        "price":"$ 200.00",
+        "tag":"New"
+    },
+    {
+        "id":8,
+        "image":"/Images/product-8-1.webp",
+        "secondimage":"/Images/product-8-2.webp",
+        "Productname":"Women Western Sling Bag",
+        "price":"$ 2200.00",
+        "tag":"New"
+    },
+    {
+        "id":9,
+        "image":"/Images/product-9-1.webp",
+        "secondimage":"/Images/product-9-2.webp",
+        "Productname":"Women Heeled Sandals with Synthetic Upper",
+        "price":"$ 720.00",
+        "tag":"New"
+    },
+    {
+        "id":10,
+        "image":"/Images/product-10-1.webp",
+        "secondimage":"/Images/product-10-2.webp",
+        "Productname":"Blue Dial Analogue Fashion Watch For Womens",
+        "price":"$ 4000.00",
+        "tag":"New"
+    },
+    {
+        "id":11,
+        "image":"/Images/product-11-1.webp",
+        "secondimage":"/Images/product-11-2.webp",
+        "Productname":"Women Regular Fit Blazer with Full Sleeves",
+        "price":"$2500.00",
+        "tag":"New"
+    },
+    {
+        "id":12,
+        "image":"/Images/product-12-1.webp",
+        "secondimage":"/Images/product-12-2.webp",
+        "Productname":"9 to 5 Powerplay Matte Compact Oil Control Formula with Vitamin E - Melon",
+        "price":"$200.00",
+        "tag":"New"
+    },
+    {
+        "id":13,
+        "image":"/Images/product-13-1.webp",
+        "secondimage":"/Images/product-13-2.webp",
+        "Productname":"Women Embroidered Flared Kurta",
+        "price":"$500.00",
+        "tag":"New"
+    },
+    {
+        "id":14,
+        "image":"/Images/product-14-1.webp",
+        "secondimage":"/Images/product-14-2.webp",
+        "Productname":"Womens Train All Day Training Tights with Pockets",
+        "price":"$600.00",
+        "tag":"New"
+    },
+    {
+        "id":15,
+        "image":"/Images/product-15-1.webp",
+        "secondimage":"/Images/product-15-2.webp",
+        "Productname":"Women Embroidered Scarf with Tassels",
+        "price":"$450.00",
+        "tag":"New"
+    }
+
+
+]
